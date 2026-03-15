@@ -1,0 +1,8 @@
+build/
+*.qdrep
+*.nsys-rep
+ncu_*
+report_*
+*.sqlite
+exports/
+reports/
